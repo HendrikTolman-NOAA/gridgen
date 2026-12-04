@@ -8,7 +8,7 @@
 # @author Aldgisl (Agentic AI), Hendrik Tolman
 # @author Jules (Agentic AI) (contributor)
 # @date Initial: 2026-10-02
-# @date Latest Update: 2026-10-20
+# @date Latest Update: 2026-12-04
 
 """Unit tests for Python grid generation runner script (run_gridgen.sh)."""
 
@@ -706,7 +706,7 @@ def test_run_gridgen_user_polygons_flags(tmp_path: Path):
         check=False,
     )
     assert res_all.returncode == 0
-    assert "Loaded 155 active user-defined coastal polygons." in res_all.stdout
+    assert "Loaded 164 active user-defined coastal polygons." in res_all.stdout
 
 
 def test_run_gridgen_real_lat_lon_args(tmp_path: Path):
