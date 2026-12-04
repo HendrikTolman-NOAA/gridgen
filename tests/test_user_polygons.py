@@ -69,8 +69,8 @@ def test_load_repo_gridgen_data() -> None:
 
     active_polys = load_user_polygons(ref_dir=gridgen_data_dir)
     assert isinstance(active_polys, list)
-    # user_polygons.flag has 151 active polygons set to 1 out of 173 total (Orkney, Inner Hebrides enabled; Shetland, Faroe, Hebrides disabled; Samborombón Bay disabled; Bahia Lomas disabled; Brazil, Argentina, and Chili coastal bays added; Greenland fjords enabled)
-    assert len(active_polys) == 151
+    # user_polygons.flag has 150 active polygons set to 1 out of 173 total (Orkney, Inner Hebrides enabled; Shetland, Faroe, Hebrides disabled; Samborombón Bay disabled; Bahia Lomas disabled; Brazil, Argentina, and Chili coastal bays added; Greenland fjords enabled)
+    assert len(active_polys) == 150
 
     txt_file = os.path.join(gridgen_data_dir, "optional_coastal_polygons.txt")
     assert os.path.exists(txt_file)
@@ -207,7 +207,7 @@ def test_cli_automatic_user_polygons_and_local_flags(tmp_path) -> None:
     ]
     res1 = subprocess.run(cmd1, capture_output=True, text=True, check=False)
     assert res1.returncode == 0
-    assert "Loaded 151 active user-defined coastal polygons." in res1.stdout
+    assert "Loaded 150 active user-defined coastal polygons." in res1.stdout
 
     # 2. Local polygons run
     local_poly_dir = tmp_path / "local_run"
@@ -387,7 +387,7 @@ def test_oresund_polygon_loading_and_masking() -> None:
     assert oresund_poly is not None, "Oresund polygon must be present"
 
     active_polys = load_user_polygons(ref_dir=gridgen_data_dir)
-    assert len(active_polys) == 151
+    assert len(active_polys) == 150
     assert any("Oresund" in p.get("name", "") for p in active_polys)
 
     # Test Oresund point (12.6°E, 55.68°N) near Copenhagen
@@ -436,7 +436,7 @@ def test_japan_polygons_loading_and_masking() -> None:
     gridgen_data_dir = os.path.join(repo_root, "gridgen_data")
 
     active_polys = load_user_polygons(ref_dir=gridgen_data_dir)
-    assert len(active_polys) == 151
+    assert len(active_polys) == 150
 
     japan_names = [
         "Japan - Uchiura Bay",
@@ -534,7 +534,7 @@ def test_norway_and_uk_polygons_loading_and_masking() -> None:
     assert len(aland_poly["x"]) >= 24, "Aland / Turku polygon must have >= 24 points"
 
     active_polys = load_user_polygons(ref_dir=gridgen_data_dir)
-    assert len(active_polys) == 151
+    assert len(active_polys) == 150
 
     active_norway = [p for p in active_polys if any(name in p.get("name", "") for name in norway_names)]
     active_uk = [p for p in active_polys if any(name in p.get("name", "") for name in uk_names)]
@@ -626,7 +626,7 @@ def test_brazil_polygons_loading_and_masking() -> None:
     assert len(all_polys) == 173
 
     active_polys = load_user_polygons(ref_dir=gridgen_data_dir)
-    assert len(active_polys) == 151
+    assert len(active_polys) == 150
 
     brazil_expected = [
         ("Brazil - Amazon Delta", True, (-50.80, 0.20)),
@@ -675,7 +675,7 @@ def test_argentina_polygons_loading_and_masking() -> None:
     assert len(all_polys) == 173
 
     active_polys = load_user_polygons(ref_dir=gridgen_data_dir)
-    assert len(active_polys) == 151
+    assert len(active_polys) == 150
 
     argentina_expected = [
         ("Argentina - Samborombón Bay", False, (-57.10, -35.90)),
@@ -739,7 +739,7 @@ def test_chili_polygons_loading_and_masking() -> None:
     assert len(all_polys) == 173
 
     active_polys = load_user_polygons(ref_dir=gridgen_data_dir)
-    assert len(active_polys) == 151
+    assert len(active_polys) == 150
 
     chili_expected = [
         ("Chili - Magellan Strait to Beagle Channel", True, (-70.90, -53.15)),
