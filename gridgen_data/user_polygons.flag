@@ -7,160 +7,161 @@
   7 0 	 Gulf of Aden
   8 0 	 Gulf of Oman
   9 0 	 Mediterranean Sea
- 10 0 	 Aegean Sea
- 11 0 	 Adriatic
- 12 0 	 Black Sea
- 13 0 	 Sea of Azov
- 14 0 	 Baltic Sea
- 15 1 	 Baltic Sea - The Gulf of Riga and Moonsund
- 16 1 	 Baltic Sea - Gulf of Gdansk
- 17 1 	 Baltic Sea - Kurisches Haff
- 18 1 	 Baltic Sea - Bay of Greifswald and waters around Rugen
- 19 1 	 Baltic Sea - The Aland Islands and Turku Archipelago
- 20 1 	 Denmark - Store and Lille Belt, The Kieler Bucht and the waters West of Samso
- 21 1 	 Denmark - Oresund
- 22 1 	 Netherlands - Wester Schelde
- 23 1 	 Waddenzee East of the Elbe River
- 24 1 	 Waddenzee North of the Elbe River
- 25 1 	 Norway - Oslofjord
- 26 1 	 Norway - Hardangerfjord
- 27 1 	 Norway - Sognefjord
- 28 1 	 Norway - Trondheimsfjord
- 29 0 	 Norway - Vestfjorden
- 30 1 	 Norway - Varangerfjorden
- 31 1 	 Norway - Northern Fjords (Andenes to Russian border)
- 32 1 	 UK - Firth of Forth
- 33 1 	 UK - Moray Firth
- 34 1 	 UK - Solway Firth
- 35 1 	 UK - The Wash
- 36 1 	 UK - Thames Estuary
- 37 1 	 UK - Bristol Channel
- 38 0 	 UK - Irish Sea
- 39 1 	 UK - Orkney Islands
- 40 0 	 UK - Shetland Islands
- 41 0 	 UK - Hebrides
- 42 1 	 UK - Inner Hebrides, Firth of Clyde, and SW Islands
- 43 0 	 Faroe Islands
- 44 1 	 Iceland - Eyjafjörður
- 45 1 	 Iceland - Skagafjörður
- 46 1 	 Iceland - Húnaflói
- 47 1 	 Iceland - Ísafjarðardjúp
- 48 1 	 Iceland - Breiðafjörður
- 49 0 	 Iceland - Faxaflói
- 50 1 	 Iceland - Þistilfjörður
- 51 1 	 Iceland - Bakkaflói
- 52 1 	 Iceland - Skjálfandi
- 53 1 	 Iceland - Öxnafjörður
- 54 1 	 Iceland - Vopnafjörður
- 55 1 	 Greenland - Tasermiut Fjord
- 56 1 	 Greenland - Scoresby Sund
- 57 1 	 Greenland - Kong Oscar Fjord & Alpefjord
- 58 1 	 Greenland - Kaiser Franz Joseph Fjord
- 59 1 	 Greenland - Independence Fjord
- 60 1 	 Greenland - Victoria Fjord
- 61 1 	 Greenland - Sherard Osborn Fjord
- 62 1 	 Greenland - Inglefield Bredning
- 63 1 	 Greenland - Uummannaq Fjord
- 64 1 	 USA East Coast - Long Island Sound
- 65 1 	 USA East Coast - Delaware Bay
- 66 1 	 USA East Coast - Atlantic City
- 67 1 	 USA East Coast - Chesapeake Bay + Ocean City
- 68 1 	 USA East Coast - Pamlico Sound (Cape Hatteras)
- 69 1 	 USA East Coast - Cape Canaveral (Florida)
- 70 1 	 USA Gulf Coast - Charlotte Harbour (Florida)
- 71 1 	 USA Gulf Coast - Tampa Bay (Florida)
- 72 1 	 USA Gulf Coast - Panama City (Florida)
- 73 1 	 USA Gulf Coast - Mobile Bay (Alabama)
- 74 1 	 USA Gulf Coast - Lake Pontchartrain (New Orleans)
- 75 1 	 USA Gulf Coast - Grand Isle (New Orleans)
- 76 1 	 USA Gulf Coast - Sabine Lake (Louisiana)
- 77 1 	 USA Gulf Coast - Galveston Bay (Texas)
- 78 1 	 USA Gulf Coast - Padre Island (Texas)
- 79 1 	 Mexico Gulf Coast - Laguna Madre
- 80 1 	 Mexico Gulf Coast - Tamiahua
- 81 1 	 Mexico Gulf Coast - Paso Real (Yukatan)
- 82 1 	 Mexico Gulf Coast - Belize (Yukatan)
- 83 1 	 Honduras Gulf Coast - Laguna Caratasca
- 84 1 	 Nicaragua Gulf Coast
- 85 1 	 Panama Gulf Coast
- 86 1 	 Columbia Gulf Coast
- 87 1 	 Venezuela Gulf Coast - Lago de Maracaibo
- 88 1 	 Venezuela Gulf Coast - Gulf of Paria
- 89 1 	 Brazil - Amazon Delta
- 90 1 	 Brazil - Baja do Marajo
- 91 1 	 Brazil - Baja do Sao Marcos
- 92 1 	 Brazil - Baja de Sao Jose
- 93 1 	 Brazil - Bay of All Saints
- 94 1 	 Brazil - Guanabara Bay
- 95 1 	 Brazil - Septiba Bay and Baia de Ilha Grande
- 96 1 	 Brazil - Lagoa dos Patos
- 97 0 	 Argentina - Samborombón Bay
- 98 1 	 Argentina - Bahía Blanca
- 99 1 	 Argentina - Bahía Anegada
-100 1 	 Argentina - Golfo Nuevo
-101 1 	 Argentina - Bahía de San Sebastián
-102 1 	 Chili - Magellan Strait to Beagle Channel
-103 1 	 Chili - Gulf of Penas
-104 1 	 Chili - Aisen Fjord
-105 1 	 Chili - Gulf of Corcovado
-106 1 	 Chili - Gulf of Ancud
-107 1 	 Chili - Reloncavi Estuary
-108 1 	 Peru - Bahía de Sechura
-109 1 	 Ecuador - Gulf of Guayaquil
-110 1 	 Ecuador - Cayapas-Mataje Estuary
-111 1 	 Costa Rica - Golfo de Dulce
-112 1 	 Costa Rica - Gulf of Nicoya
-113 1 	 Costa Rica - Gulf of Papagayo
-114 1 	 Costa Rica - Gulf of Santa Elena
-115 1 	 Costa Rica - Salinas Bay
-116 1 	 Gulf of Fonseca
-117 1 	 Mexico Pacific - Lagunas Superior and Inferior to Mar Muerto
-118 1 	 Mexico Pacific - Laguna de Tres Palos
-119 1 	 Mexico Pacific - Acapulco Bay
-120 1 	 Mexico Pacific - Laguna de Coyuca
-121 1 	 Mexico Pacific - Bahia de Banderas
-122 1 	 Mexico Pacific - Bay of Magdalena (Baja California)
-123 1 	 Mexico Pacific - Laguna S. Ignacio (Baja California)
-124 1 	 Mexico Pacific - Lake Ojo de Liebre (Baja California)
-125 0 	 Gulf of California
-126 1 	 Salton Sea
-127 1 	 US West Coast - San Francisco Harbor
-128 1 	 US West Coast - Columbia River Estuary
-129 1 	 Strait of Juan de Fuca + Puget Sound
-130 1 	 Canada West Coast
-131 1 	 Alaska - Alexander Archipelago (Chatham Strait, Sitka)
-132 1 	 Alaska - Yakutat Bay
-133 1 	 Alaska - Cook Inlet
-134 1 	 Alaska - Prince William Sound
-135 1 	 Siberia - Anadyr Estuary
-136 1 	 Siberia - Kresta Bay
-137 1 	 Siberia - Providence Bay
-138 1 	 Siberia - Kolyuchinskaya Bay
-139 1 	 Siberia - Chaunskaya Bay
-140 1 	 Siberia - Omulyakhskaya Bay
-141 1 	 Siberia - Khatangskiy Zaliv
-142 1 	 Siberia - Yeniseyskiy Zaliv
-143 1 	 Siberia - Khalmyer Bay
-144 1 	 Siberia - Gulf of Ob
-145 1 	 Siberia - Baydaratskaya Guba
-146 1 	 White Sea
-147 0 	 Sea of Okhotsk
-148 1 	 Sea of Okhotsk - Penzhina Bay
-149 1 	 Sea of Okhotsk - Gizhigin Bay
-150 1 	 Sea of Okhotsk - Taui Bay
-151 1 	 Sea of Okhotsk - Udskaya Guba
-152 1 	 Sea of Okhotsk - Guba Yakshina
-153 1 	 Sea of Okhotsk - Zaliv Akademii
-154 0 	 Sea of Japan
-155 1 	 Japan - Uchiura Bay
-156 1 	 Japan - Mutsu Bay
-157 1 	 Japan - Tokyo Bay
-158 1 	 Japan - Ise Bay
-159 1 	 Japan - Osaka Bay
-160 1 	 Japan - Seto Inland Sea
-161 1 	 Japan - Yamaguchi Bay
-162 1 	 Japan - Ariake Sea
-163 1 	 Japan - Kagoshima Bay
-164 1 	 Japan - Omura Bay
-165 1 	 China - Pearl River Estuary and Victoria Harbour (Hong Kong)
-166 1 	 Ethiopia - Lake Afrera
+ 10 1 	 Egypt - Qattara Depression
+ 11 0 	 Aegean Sea
+ 12 0 	 Adriatic
+ 13 0 	 Black Sea
+ 14 0 	 Sea of Azov
+ 15 0 	 Baltic Sea
+ 16 1 	 Baltic Sea - The Gulf of Riga and Moonsund
+ 17 1 	 Baltic Sea - Gulf of Gdansk
+ 18 1 	 Baltic Sea - Kurisches Haff
+ 19 1 	 Baltic Sea - Bay of Greifswald and waters around Rugen
+ 20 1 	 Baltic Sea - The Aland Islands and Turku Archipelago
+ 21 1 	 Denmark - Store and Lille Belt, The Kieler Bucht and the waters West of Samso
+ 22 1 	 Denmark - Oresund
+ 23 1 	 Netherlands - Wester Schelde
+ 24 1 	 Waddenzee East of the Elbe River
+ 25 1 	 Waddenzee North of the Elbe River
+ 26 1 	 Norway - Oslofjord
+ 27 1 	 Norway - Hardangerfjord
+ 28 1 	 Norway - Sognefjord
+ 29 1 	 Norway - Trondheimsfjord
+ 30 0 	 Norway - Vestfjorden
+ 31 1 	 Norway - Varangerfjorden
+ 32 1 	 Norway - Northern Fjords (Andenes to Russian border)
+ 33 1 	 UK - Firth of Forth
+ 34 1 	 UK - Moray Firth
+ 35 1 	 UK - Solway Firth
+ 36 1 	 UK - The Wash
+ 37 1 	 UK - Thames Estuary
+ 38 1 	 UK - Bristol Channel
+ 39 0 	 UK - Irish Sea
+ 40 1 	 UK - Orkney Islands
+ 41 0 	 UK - Shetland Islands
+ 42 0 	 UK - Hebrides
+ 43 1 	 UK - Inner Hebrides, Firth of Clyde, and SW Islands
+ 44 0 	 Faroe Islands
+ 45 1 	 Iceland - Eyjafjörður
+ 46 1 	 Iceland - Skagafjörður
+ 47 1 	 Iceland - Húnaflói
+ 48 1 	 Iceland - Ísafjarðardjúp
+ 49 1 	 Iceland - Breiðafjörður
+ 50 0 	 Iceland - Faxaflói
+ 51 1 	 Iceland - Þistilfjörður
+ 52 1 	 Iceland - Bakkaflói
+ 53 1 	 Iceland - Skjálfandi
+ 54 1 	 Iceland - Öxnafjörður
+ 55 1 	 Iceland - Vopnafjörður
+ 56 1 	 Greenland - Tasermiut Fjord
+ 57 1 	 Greenland - Scoresby Sund
+ 58 1 	 Greenland - Kong Oscar Fjord & Alpefjord
+ 59 1 	 Greenland - Kaiser Franz Joseph Fjord
+ 60 1 	 Greenland - Independence Fjord
+ 61 1 	 Greenland - Victoria Fjord
+ 62 1 	 Greenland - Sherard Osborn Fjord
+ 63 1 	 Greenland - Inglefield Bredning
+ 64 1 	 Greenland - Uummannaq Fjord
+ 65 1 	 USA East Coast - Long Island Sound
+ 66 1 	 USA East Coast - Delaware Bay
+ 67 1 	 USA East Coast - Atlantic City
+ 68 1 	 USA East Coast - Chesapeake Bay + Ocean City
+ 69 1 	 USA East Coast - Pamlico Sound (Cape Hatteras)
+ 70 1 	 USA East Coast - Cape Canaveral (Florida)
+ 71 1 	 USA Gulf Coast - Charlotte Harbour (Florida)
+ 72 1 	 USA Gulf Coast - Tampa Bay (Florida)
+ 73 1 	 USA Gulf Coast - Panama City (Florida)
+ 74 1 	 USA Gulf Coast - Mobile Bay (Alabama)
+ 75 1 	 USA Gulf Coast - Lake Pontchartrain (New Orleans)
+ 76 1 	 USA Gulf Coast - Grand Isle (New Orleans)
+ 77 1 	 USA Gulf Coast - Sabine Lake (Louisiana)
+ 78 1 	 USA Gulf Coast - Galveston Bay (Texas)
+ 79 1 	 USA Gulf Coast - Padre Island (Texas)
+ 80 1 	 Mexico Gulf Coast - Laguna Madre
+ 81 1 	 Mexico Gulf Coast - Tamiahua
+ 82 1 	 Mexico Gulf Coast - Paso Real (Yukatan)
+ 83 1 	 Mexico Gulf Coast - Belize (Yukatan)
+ 84 1 	 Honduras Gulf Coast - Laguna Caratasca
+ 85 1 	 Nicaragua Gulf Coast
+ 86 1 	 Panama Gulf Coast
+ 87 1 	 Columbia Gulf Coast
+ 88 1 	 Venezuela Gulf Coast - Lago de Maracaibo
+ 89 1 	 Venezuela Gulf Coast - Gulf of Paria
+ 90 1 	 Brazil - Amazon Delta
+ 91 1 	 Brazil - Baja do Marajo
+ 92 1 	 Brazil - Baja do Sao Marcos
+ 93 1 	 Brazil - Baja de Sao Jose
+ 94 1 	 Brazil - Bay of All Saints
+ 95 1 	 Brazil - Guanabara Bay
+ 96 1 	 Brazil - Septiba Bay and Baia de Ilha Grande
+ 97 1 	 Brazil - Lagoa dos Patos
+ 98 0 	 Argentina - Samborombón Bay
+ 99 1 	 Argentina - Bahía Blanca
+100 1 	 Argentina - Bahía Anegada
+101 1 	 Argentina - Golfo Nuevo
+102 1 	 Argentina - Bahía de San Sebastián
+103 1 	 Chili - Magellan Strait to Beagle Channel
+104 1 	 Chili - Gulf of Penas
+105 1 	 Chili - Aisen Fjord
+106 1 	 Chili - Gulf of Corcovado
+107 1 	 Chili - Gulf of Ancud
+108 1 	 Chili - Reloncavi Estuary
+109 1 	 Peru - Bahía de Sechura
+110 1 	 Ecuador - Gulf of Guayaquil
+111 1 	 Ecuador - Cayapas-Mataje Estuary
+112 1 	 Costa Rica - Golfo de Dulce
+113 1 	 Costa Rica - Gulf of Nicoya
+114 1 	 Costa Rica - Gulf of Papagayo
+115 1 	 Costa Rica - Gulf of Santa Elena
+116 1 	 Costa Rica - Salinas Bay
+117 1 	 Gulf of Fonseca
+118 1 	 Mexico Pacific - Lagunas Superior and Inferior to Mar Muerto
+119 1 	 Mexico Pacific - Laguna de Tres Palos
+120 1 	 Mexico Pacific - Acapulco Bay
+121 1 	 Mexico Pacific - Laguna de Coyuca
+122 1 	 Mexico Pacific - Bahia de Banderas
+123 1 	 Mexico Pacific - Bay of Magdalena (Baja California)
+124 1 	 Mexico Pacific - Laguna S. Ignacio (Baja California)
+125 1 	 Mexico Pacific - Lake Ojo de Liebre (Baja California)
+126 0 	 Gulf of California
+127 1 	 Salton Sea
+128 1 	 US West Coast - San Francisco Harbor
+129 1 	 US West Coast - Columbia River Estuary
+130 1 	 Strait of Juan de Fuca + Puget Sound
+131 1 	 Canada West Coast
+132 1 	 Alaska - Alexander Archipelago (Chatham Strait, Sitka)
+133 1 	 Alaska - Yakutat Bay
+134 1 	 Alaska - Cook Inlet
+135 1 	 Alaska - Prince William Sound
+136 1 	 Siberia - Anadyr Estuary
+137 1 	 Siberia - Kresta Bay
+138 1 	 Siberia - Providence Bay
+139 1 	 Siberia - Kolyuchinskaya Bay
+140 1 	 Siberia - Chaunskaya Bay
+141 1 	 Siberia - Omulyakhskaya Bay
+142 1 	 Siberia - Khatangskiy Zaliv
+143 1 	 Siberia - Yeniseyskiy Zaliv
+144 1 	 Siberia - Khalmyer Bay
+145 1 	 Siberia - Gulf of Ob
+146 1 	 Siberia - Baydaratskaya Guba
+147 1 	 White Sea
+148 0 	 Sea of Okhotsk
+149 1 	 Sea of Okhotsk - Penzhina Bay
+150 1 	 Sea of Okhotsk - Gizhigin Bay
+151 1 	 Sea of Okhotsk - Taui Bay
+152 1 	 Sea of Okhotsk - Udskaya Guba
+153 1 	 Sea of Okhotsk - Guba Yakshina
+154 1 	 Sea of Okhotsk - Zaliv Akademii
+155 0 	 Sea of Japan
+156 1 	 Japan - Uchiura Bay
+157 1 	 Japan - Mutsu Bay
+158 1 	 Japan - Tokyo Bay
+159 1 	 Japan - Ise Bay
+160 1 	 Japan - Osaka Bay
+161 1 	 Japan - Seto Inland Sea
+162 1 	 Japan - Yamaguchi Bay
+163 1 	 Japan - Ariake Sea
+164 1 	 Japan - Kagoshima Bay
+165 1 	 Japan - Omura Bay
+166 1 	 China - Pearl River Estuary and Victoria Harbour (Hong Kong)
+167 1 	 Ethiopia - Lake Afrera
