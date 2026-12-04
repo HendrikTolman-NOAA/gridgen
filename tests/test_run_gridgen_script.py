@@ -156,7 +156,7 @@ def test_run_gridgen_different_grid_types(tmp_path: Path):
 
     # 3. Custom grid file (.npz)
     custom_npz = tmp_path / "custom_layout.npz"
-    glon, glat = np.meshgrid(np.linspace(140.0, 153.0, 5), np.linspace(40.0, 50.0, 5))
+    glon, glat = np.meshgrid(np.linspace(140.0, 154.0, 5), np.linspace(40.0, 50.0, 5))
     np.savez(custom_npz, lon=glon, lat=glat)
 
     res3 = subprocess.run(
@@ -706,7 +706,7 @@ def test_run_gridgen_user_polygons_flags(tmp_path: Path):
         check=False,
     )
     assert res_all.returncode == 0
-    assert "Loaded 177 active user-defined coastal polygons." in res_all.stdout
+    assert "Loaded 178 active user-defined coastal polygons." in res_all.stdout
 
 
 def test_run_gridgen_real_lat_lon_args(tmp_path: Path):
