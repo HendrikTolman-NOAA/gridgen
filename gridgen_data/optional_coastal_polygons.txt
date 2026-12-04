@@ -2829,7 +2829,7 @@
      129.750000      32.950000
      129.820000      33.020000
 
-# Polygon 165: China - Pearl River Estuary (Hong Kong) (Level: 1, Points: 18)
+# Polygon 165: China - Pearl River Estuary and Victoria Harbour (Hong Kong) (Level: 1, Points: 18)
      113.540000      22.100000
      113.545000      22.200000
      113.560000      22.400000
